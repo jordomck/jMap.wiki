@@ -9,9 +9,11 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 
 * Processed odometry and laser data in Unity to render the current [view](http://i.imgur.com/9stxrQR.png) of the robot.
 
-* Changed the transformations to reflect the fact that the laser is near the front of the robot, increasing acccuracy of perception.
+* Changed the transformations to reflect the fact that the laser is near the front of the robot, increasing accuracy of perception.
 
 * Refactored listener code, reducing rendering latency from 3 seconds to about one third of a second.
+
+* Added feature that destroys outlier laser readings before they can be baked into the final map.
 
 * Added line renderers to remember unobstructed sight lines. Produced a 360 [scan](http://i.imgur.com/YXdonFO.png) of the lab.
 
