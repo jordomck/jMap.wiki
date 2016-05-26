@@ -1,5 +1,6 @@
 # jMap
 
-jMap is an unoptimized mapping program designed to work with a Fetch robot implemented in Unity.
+jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 
-## week 1
+## Week of 5/23/16 - 5/27/16
+Achieved [connection](http://i.imgur.com/QP3tyki.png) with Fetch robot through Cookie network
