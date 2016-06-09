@@ -37,6 +37,8 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 
 * Removed several severe memory leaks from renderer, which can now be run for arbitrary amounts of time without severe framerate loss
 
+* Reduced rendering latency to less than 1/6th of a second, faster than the scans come in.
+
 * Officially diagnosed Fetch18 with issues related to poor odometry.
 
 * Research into ICP algorithm papers
