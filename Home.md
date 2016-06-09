@@ -42,3 +42,9 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 * Officially diagnosed Fetch18 with issues related to poor odometry.
 
 * Research into ICP algorithm papers
+
+* Added capability to take two separate snapshots to be pointmatched using ICP
+
+* Allowed manual rotation of snapshots using the arrow keys
+
+* Implemented and tested a magnitude sum heuristic for matching two snapshots. As rotations become more similar, the number goes down.
