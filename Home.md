@@ -20,3 +20,23 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 * Created [git repository](https://github.com/jordomck/jMap)
 
 * Began work on git [wiki](https://github.com/jordomck/jMap/wiki/Home/_edit)
+
+## Week of 5/29 - 6/3
+
+* Produced several different rendering modes for data points
+
+* Designed algorithm to render walls as single lines instead of point clusters
+
+* Created blurry but otherwise consistent maps of the lab
+
+* Added robust synchronization system that ensures data is rendered with its appropriate odometry
+
+## Week of 6/6 - 6/10
+
+* Tripled framerate of renderer
+
+* Removed several severe memory leaks from renderer, which can now be run for arbitrary amounts of time without severe framerate loss
+
+* Officially diagnosed Fetch18 with issues related to poor odometry.
+
+* Research into ICP algorithm papers
