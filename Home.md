@@ -48,3 +48,61 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 * Allowed manual rotation of snapshots using the arrow keys
 
 * Implemented and tested a magnitude sum heuristic for matching two snapshots. As rotations become more similar, the number goes down.
+
+
+## Week of 6/13 to 6/17
+
+* Work on applying ICP to a realtime scanner
+
+* Early point alignment in realtime
+
+* Several days of work on reducing performance cost of walls
+
+## Week of 6/20 to 6/24
+ 
+* Changed the nearest-neighbor algorithm to make it much more efficient
+
+* Added a measure to allow downsampling of ICP pairings
+
+* Added a parameter limiting the maximum length that pairings can be created
+
+* Created a loop that waits until ICP converges before returning
+
+
+## Week of 6/27 to 7/1
+
+* Configured ICP to work better in realtime
+
+* Implemented a new point matching algorithm that favors denser areas of the map ![Here](http://i.imgur.com/oK4myAm.png)
+
+* Implemented a new point matching algorithm that favors closer scans 
+
+* Extensive testing of parameter space to find the most effective ICP ![Here](http://i.imgur.com/eCW17Ta.png)
+
+* Example scan of what this looked like: ![Here](http://i.imgur.com/gBF5t0R.png)
+
+
+## Week of 7/5 to 7/8
+
+* Literature review of loop closure papers by Ed Olson
+
+* Found a serious bug with ICP that was causing its odometry corrections to get overwritten
+
+* Implemented improved ICP slam that moves the robot in the xy plane according to scans
+
+## Week of 7/11 to 7/15
+
+* Implemented a new SLAM algorithm for the rotation of the robot
+
+* Set up mesh radio
+
+* Attempted several different methods of aligning the robot
+
+* Resolved a major bug that caused some scans to come in with just a few points, which reduced the number of malformed scans
+
+* Testing and parameter space search for most efficient performance
+
+* Wide-ranging refactor of code for performance improvements
+
+* Produced ICP SLAM scans of the outer hallways with the mesh radio. ![Scan 1](http://i.imgur.com/bcgd4QQ.png)
+![scan 2](http://i.imgur.com/v9RN0rh.png)
