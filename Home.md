@@ -73,7 +73,7 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 
 * Configured ICP to work better in realtime
 
-* Implemented a new point matching algorithm that favors denser areas of the map ![Here](http://i.imgur.com/oK4myAm.png)
+* Implemented a new point matching algorithm that favors denser areas of the map [Here](http://i.imgur.com/oK4myAm.png)
 
 * Implemented a new point matching algorithm that favors closer scans 
 
@@ -86,7 +86,7 @@ jMap is an unoptimized mapping program for a Fetch robot, implemented in Unity.
 
 * Literature review of loop closure papers by Ed Olson
 
-* Found a serious bug with ICP that was causing its odometry corrections to get overwritten
+* Repaired a serious bug with ICP that was causing its odometry corrections to get overwritten
 
 * Implemented improved ICP slam that moves the robot in the xy plane according to scans
 
